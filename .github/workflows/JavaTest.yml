@@ -10,7 +10,7 @@ env:
   EC2_USER: 'ec2-user'
   EC2_HOST: '16.176.174.164'
   SRC_PATH: 'build/libs/*.jar'
-  DEST_PATH: 'home/ec2-user/StudentManagement.jar'
+  DEST_PATH: '/home/ec2-user/StudentManagement.jar'
 
 jobs:
   deploy:
